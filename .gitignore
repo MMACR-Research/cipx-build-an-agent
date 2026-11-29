@@ -1,0 +1,11 @@
+ai.py
+__pycache__/
+.vscode/
+main_backup*.py
+main_scratch.txt
+ABT_INST (idea).py
+notopenai/
+STARTER_KIT_README.txt
+BEST-PRACTICES_*.md
+README_*.md
+zz_*.py
