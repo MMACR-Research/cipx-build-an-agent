@@ -16,7 +16,7 @@ Claude is working alongside me as I build these agents. Claude reviews my work, 
 
 I plan to use what I learn here in my final project for PAI, Stanford's Probability for AI course. That is why, beyond completing the assignment, I logged outcomes that can serve as baselines and help me form hypotheses.
 
-A reference to this Agent Demo will also appear in my CiPX final project, a menu that brings together my favorite enhanced assignments, including my own versions of "Guess my Animal", "Wordle", "Emoji Translator" and the "Chatbot". The link to this repo is still pending. The [final project](https://codeinplace.stanford.edu/cipx/share/rC8VIBW5vuuHDSmbl9FX) is hosted in CiPX: https://codeinplace.stanford.edu/cipx/share/rC8VIBW5vuuHDSmbl9FX
+A reference to this Agent Demo will also appear in my CiPX final project, a menu that brings together my favorite enhanced assignments, including my own versions of "Guess my Animal", "Wordle", "Emoji Translator" and the "Chatbot". The [final project](https://codeinplace.stanford.edu/cipx/share/rC8VIBW5vuuHDSmbl9FX) is hosted in CiPX: https://codeinplace.stanford.edu/cipx/share/rC8VIBW5vuuHDSmbl9FX
 
 ## Setup and run
 You need Python 3.12 or newer and a course API key (from the course's build-an-agent/key page; it works only for course students).
